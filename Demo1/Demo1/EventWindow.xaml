@@ -1,0 +1,123 @@
+﻿<Window x:Class="Demo1.EventWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Demo1"
+        mc:Ignorable="d"
+        Title="Управление мероприятиями" 
+        Height="800" Width="1100"
+        MinHeight="800" MinWidth="1100"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Window.Resources>
+        <Style x:Key="EventCardStyle" TargetType="Border">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#DDD"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="Padding" Value="18"/>
+            <Setter Property="Width" Value="320"/>
+            <Setter Property="Height" Value="450"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect Color="#333" BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <DataTemplate x:Key="EventCardTemplate">
+            <Border Style="{StaticResource EventCardStyle}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <StackPanel>
+                        <!-- Название мероприятия -->
+                        <TextBlock Text="{Binding events_name}" 
+                           FontWeight="Bold" FontSize="18" Foreground="#222"
+                           TextWrapping="Wrap" />
+
+                        <!-- Тип мероприятия -->
+                        <TextBlock Text="Тип мероприятия:" FontWeight="SemiBold" FontSize="14" Foreground="#666" Margin="0,10,0,0"/>
+                        <TextBlock Text="{Binding FirstTypeName}" 
+                           FontSize="14" Foreground="#444"
+                           TextWrapping="Wrap" />
+
+                        <!-- Направление мероприятия -->
+                        <TextBlock Text="Направление:" FontWeight="SemiBold" FontSize="14" Foreground="#666" Margin="0,10,0,0"/>
+                        <TextBlock Text="{Binding FirstDirectionName}" 
+                           FontSize="14" Foreground="#444"
+                           TextWrapping="Wrap"  />
+
+                        <!-- Дата проведения -->
+                        <TextBlock Text="Дата:" FontWeight="SemiBold" FontSize="14" Foreground="#666" Margin="0,10,0,0"/>
+                        <TextBlock Text="{Binding date_event, StringFormat=dd.MM.yyyy}" FontSize="14" Foreground="#444"/>
+
+                        <!-- Длительность -->
+                        <TextBlock Text="Длительность (дней):" FontWeight="SemiBold" FontSize="14" Foreground="#666" Margin="0,10,0,0"/>
+                        <TextBlock Text="{Binding day}" FontSize="14" Foreground="#444"/>
+
+                        <!-- Количество активностей -->
+                        <TextBlock Text="Количество активностей:" FontWeight="SemiBold" FontSize="14" Foreground="#666" Margin="0,10,0,0"/>
+                        <TextBlock Text="{Binding EventActivity.Count}" FontSize="14" Foreground="#444"/>
+
+                        <!-- Города -->
+                        <TextBlock Text="Города:" FontWeight="SemiBold" FontSize="14" Foreground="#666" Margin="0,10,0,0"/>
+                        <ItemsControl ItemsSource="{Binding Cities}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding city_name}" FontSize="13" Foreground="#555" TextWrapping="Wrap" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                    <Button Grid.Row="1"
+                    Content="Удалить"
+                    Tag="{Binding id_event}"
+                    Click="DeleteEventButton_Click"
+                    Background="#ABCDEF"
+                    Foreground="White"
+                    Padding="12,6"
+                    FontWeight="SemiBold"
+                    BorderThickness="0"
+                    Margin="0,12,0,0"
+                    HorizontalAlignment="Stretch"
+                    Height="38"
+                    Cursor="Hand"/>
+                </Grid>
+            </Border>
+        </DataTemplate>
+
+
+
+        <ItemsPanelTemplate x:Key="CardsPanel">
+            <WrapPanel HorizontalAlignment="Center" IsItemsHost="True"/>
+        </ItemsPanelTemplate>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Menu Grid.Row="0" Background="#3E3F43" Foreground="White" FontSize="16" FontWeight="DemiBold">
+            <MenuItem Header="Назад" Margin="10,10,0,10" Click="BackButton_Click"/>
+        </Menu>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="10">
+            <ItemsControl x:Name="EventsItemsControl"
+                          ItemTemplate="{StaticResource EventCardTemplate}"
+                          ItemsPanel="{StaticResource CardsPanel}"/>
+        </ScrollViewer>
+
+        <Button Grid.Row="2" Content="Добавить мероприятие" 
+                Click="AddEventButton_Click" 
+                Width="200" Height="40" Margin="0,10,0,10"
+                HorizontalAlignment="Center" Background="#ABCDEF"/>
+    </Grid>
+</Window>

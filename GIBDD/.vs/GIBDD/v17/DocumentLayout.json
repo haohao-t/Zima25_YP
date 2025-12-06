@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|c:\\users\\adeli\\desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\gibdd\\gibdd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|solutionrelative:gibdd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\gibdd\\drivereditor.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|solutionrelative:gibdd\\drivereditor.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\gibdd\\drivers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|solutionrelative:gibdd\\drivers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\gibdd\\licenceeditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|solutionrelative:gibdd\\licenceeditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\gibdd\\drivereditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8EC25361-91EE-4883-A827-A4AA3E1707B6}|GIBDD\\GIBDD.csproj|solutionrelative:gibdd\\drivereditor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "GIBDD\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\MainWindow.xaml",
+              "RelativeToolTip": "GIBDD\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-29T07:37:19.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DriverEditor.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\DriverEditor.xaml.cs",
+              "RelativeDocumentMoniker": "GIBDD\\DriverEditor.xaml.cs",
+              "ToolTip": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\DriverEditor.xaml.cs",
+              "RelativeToolTip": "GIBDD\\DriverEditor.xaml.cs",
+              "ViewState": "AQIAAN0AAAAAAAAAAAAowPsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:33:39.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Drivers.xaml",
+              "DocumentMoniker": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\Drivers.xaml",
+              "RelativeDocumentMoniker": "GIBDD\\Drivers.xaml",
+              "ToolTip": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\Drivers.xaml",
+              "RelativeToolTip": "GIBDD\\Drivers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-29T02:24:02.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LicenceEditor.xaml",
+              "DocumentMoniker": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\LicenceEditor.xaml",
+              "RelativeDocumentMoniker": "GIBDD\\LicenceEditor.xaml",
+              "ToolTip": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\LicenceEditor.xaml",
+              "RelativeToolTip": "GIBDD\\LicenceEditor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-28T17:45:12.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DriverEditor.xaml",
+              "DocumentMoniker": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\DriverEditor.xaml",
+              "RelativeDocumentMoniker": "GIBDD\\DriverEditor.xaml",
+              "ToolTip": "C:\\Users\\adeli\\Desktop\\\u0433\u0438\u0431\u0434\u0434 \u0438\u0441\u043F\u0440\\GIBDD\\GIBDD\\DriverEditor.xaml",
+              "RelativeToolTip": "GIBDD\\DriverEditor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-28T17:38:44.948Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

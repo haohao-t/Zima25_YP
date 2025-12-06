@@ -1,0 +1,453 @@
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.AssemblyReference.cache
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\Driver.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\Drivers.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\MainWindow.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\App.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.cache
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.lref
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\bin\Debug\GIBDD.exe.config
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\bin\Debug\GIBDD.exe
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\bin\Debug\GIBDD.pdb
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\Driver.baml
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\Drivers.baml
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\MainWindow.baml
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.g.resources
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.Properties.Resources.resources
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.GenerateResource.cache
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.CoreCompileInputs.cache
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.exe
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\GIBDD.pdb
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\Car.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\licence.g.cs
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\Car.baml
+C:\Users\adeli\Desktop\ФНЧ 2019 сбор (2)\GIBDD\GIBDD\obj\Debug\licence.baml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\GIBDD.exe.config
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\GIBDD.exe
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\GIBDD.pdb
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Buffers.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Memory.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.pdb
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Buffers.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Memory.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.AssemblyReference.cache
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\Car.g.cs
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\DriverEditor.g.cs
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\Drivers.g.cs
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\licence.g.cs
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\MainWindow.g.cs
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\App.g.cs
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.cache
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.lref
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\Car.baml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\DriverEditor.baml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\Drivers.baml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\licence.baml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\MainWindow.baml
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.g.resources
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.Properties.Resources.resources
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.GenerateResource.cache
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.CoreCompileInputs.cache
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.Up2Date
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.exe
+C:\Users\DRACULA\Desktop\Study\GIBDD\GIBDD\GIBDD\obj\Debug\GIBDD.pdb
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.AssemblyReference.cache
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.exe.config
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\Car.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\DriverEditor.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\Drivers.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\licence.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\MainWindow.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\App.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.cache
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.lref
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.exe
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.pdb
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\GIBDD.exe.config
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\GIBDD.exe
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\GIBDD.pdb
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Buffers.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Memory.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.pdb
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Buffers.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Memory.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\Car.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\DriverEditor.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\Drivers.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\licence.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\MainWindow.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.g.resources
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.Properties.Resources.resources
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.GenerateResource.cache
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.CoreCompileInputs.cache
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.Up2Date
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\LicenceEditor.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\LicenceEditor.g.cs
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\CarEditor.baml
+C:\Users\mrgip\OneDrive\Рабочий стол\GIBDD\GIBDD\obj\Debug\CarEditor.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\GIBDD.exe.config
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\GIBDD.exe
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\GIBDD.pdb
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Buffers.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Memory.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.pdb
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Buffers.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Memory.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.AssemblyReference.cache
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\CarEditor.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\LicenceEditor.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\Car.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\CarEditor.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\DriverEditor.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\Drivers.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\licence.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\LicenceEditor.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\MainWindow.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\App.g.cs
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.cache
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.lref
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\Car.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\DriverEditor.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\Drivers.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\licence.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\MainWindow.baml
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.g.resources
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.Properties.Resources.resources
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.GenerateResource.cache
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.CoreCompileInputs.cache
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.Up2Date
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.exe
+C:\Users\DRACULA\Desktop\Study\D\GIBDD\GIBDD\obj\Debug\GIBDD.pdb
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.AssemblyReference.cache
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\CarEditor.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\LicenceEditor.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\Car.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\CarEditor.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\DriverEditor.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\Drivers.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\licence.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\LicenceEditor.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\MainWindow.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\App.g.cs
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.cache
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD_MarkupCompile.lref
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\GIBDD.exe.config
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\GIBDD.exe
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\GIBDD.pdb
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Buffers.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Memory.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.pdb
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Design.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.Identity.Client.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\Newtonsoft.Json.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Buffers.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Collections.Immutable.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Memory.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\Car.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\DriverEditor.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\Drivers.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\licence.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\MainWindow.baml
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.g.resources
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.Properties.Resources.resources
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.GenerateResource.cache
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.CoreCompileInputs.cache
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.csproj.Up2Date
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.exe
+C:\Users\adeli\Desktop\гибдд испр\GIBDD\GIBDD\obj\Debug\GIBDD.pdb

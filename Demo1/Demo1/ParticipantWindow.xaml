@@ -1,0 +1,177 @@
+﻿<Window x:Class="Demo1.ParticipantWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Demo1"
+        mc:Ignorable="d"
+        Title="Окно участника" 
+        Height="550" Width="900"
+        MinHeight="550" MinWidth="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#F8FAFF"
+        FontFamily="Segoe UI">
+    <Window.Resources>
+        <Style TargetType="Menu">
+            <Setter Property="Background" Value="#3E3F43"/>
+            <Setter Property="Foreground" Value="#CCCCCC"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#222"/>
+            <Setter Property="FontSize" Value="16"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Background" Value="#FFF"/>
+            <Setter Property="Foreground" Value="#222"/>
+            <Setter Property="BorderBrush" Value="#B0B0B0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="Margin" Value="0,5,20,20"/>
+            <Setter Property="Padding" Value="5"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Foreground" Value="#FFF"/>
+            <Setter Property="Background" Value="#2D89EF"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,5,0,5"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Width" Value="160"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="6" 
+                                SnapsToDevicePixels="True">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="DataGrid">
+            <Setter Property="Background" Value="#FFF"/>
+            <Setter Property="Foreground" Value="#222"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="RowBackground" Value="#F8FAFF"/>
+            <Setter Property="AlternatingRowBackground" Value="#E6ECF7"/>
+            <Setter Property="GridLinesVisibility" Value="None"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="#E0E0E0"/>
+            <Setter Property="VerticalGridLinesBrush" Value="#E0E0E0"/>
+        </Style>
+        <Style TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="#E6ECF7"/>
+            <Setter Property="Foreground" Value="#222"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="BorderThickness" Value="0,0,0,1"/>
+            <Setter Property="BorderBrush" Value="#B0B0B0"/>
+            <Setter Property="Padding" Value="5"/>
+        </Style>
+        <Style TargetType="DataGridRow">
+            <Setter Property="Background" Value="#FFF"/>
+            <Setter Property="Margin" Value="0"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Меню (оставляем как есть) -->
+        <Menu Grid.Row="0">
+            <MenuItem Margin="15,5,0,5" Header="Выход" Click="MenuItem_Click"/>
+        </Menu>
+
+        <!-- Переключатели -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="30,10,0,10">
+            <Button x:Name="ProfileTabButton" Content="Мой профиль" Click="ProfileTabButton_Click" Width="160" Margin="0,0,10,0"/>
+            <Button x:Name="EventsTabButton" Content="Мои мероприятия" Click="EventsTabButton_Click" Width="160"/>
+        </StackPanel>
+
+        <!-- Контент -->
+        <Grid Grid.Row="2">
+            <!-- Профиль -->
+            <Grid x:Name="ProfilePanel" Visibility="Visible" Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Margin="0,0,20,0">
+                    <Border BorderBrush="#B0B0B0" BorderThickness="1" CornerRadius="5" Background="#E6ECF7">
+                        <Image x:Name="UserPhoto" Width="200" Height="270" Margin="10" Stretch="UniformToFill"/>
+                    </Border>
+                    <Button Content="Изменить фото" Margin="0,10,0,0" Width="200" Click="ChangePhotoButton_Click"/>
+                </StackPanel>
+                <StackPanel Grid.Column="1">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="Фамилия:" Grid.Row="0" Grid.Column="0" Margin="0,10,10,5"/>
+                        <TextBox x:Name="LastNameTextBox" Grid.Row="0" Grid.Column="1" />
+                        <TextBlock Text="Имя:" Grid.Row="1" Grid.Column="0" Margin="0,5,10,5"/>
+                        <TextBox x:Name="FirstNameTextBox" Grid.Row="1" Grid.Column="1" />
+                        <TextBlock Text="Отчество:" Grid.Row="2" Grid.Column="0" Margin="0,5,10,5"/>
+                        <TextBox x:Name="MiddleNameTextBox" Grid.Row="2" Grid.Column="1" />
+                        <TextBlock Text="Email:" Grid.Row="3" Grid.Column="0" Margin="0,5,10,5"/>
+                        <TextBox x:Name="EmailTextBox" Grid.Row="3" Grid.Column="1"/>
+                        <TextBlock Text="Телефон:" Grid.Row="4" Grid.Column="0" Margin="0,5,10,5"/>
+                        <TextBox x:Name="PhoneTextBox" Grid.Row="4" Grid.Column="1"/>
+                        <Button Content="Сохранить изменения" Grid.Row="5" Grid.Column="1" Margin="0,20,20,0" Width="200" Click="SaveButton_Click"/>
+                    </Grid>
+                </StackPanel>
+            </Grid>
+
+            <Grid x:Name="EventsPanel" Visibility="Collapsed" Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="89*"/>
+                    <ColumnDefinition Width="338*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <DataGrid x:Name="EventsGrid" AutoGenerateColumns="False" IsReadOnly="True" Grid.ColumnSpan="2" Margin="0,0,0,55" Grid.RowSpan="2" 
+                          SelectionMode="Single" HeadersVisibility="Column" CanUserResizeRows="False" RowHeight="100">
+                    <DataGrid.Columns>
+                        <DataGridTemplateColumn Header="Логотип" Width="110">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Image Source="{Binding ImagePath}" Width="100" Height="100" />
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                        <DataGridTextColumn Header="Название" Binding="{Binding events_name}" Width="*"/>
+                        <DataGridTextColumn Header="Дата" Binding="{Binding date_event, StringFormat=dd.MM.yyyy}" Width="120"/>
+                        <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="120"/>
+                        <DataGridTextColumn Header="Город" Binding="{Binding City}" Width="120"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+                <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="490,5,0,5" Grid.Column="1">
+                    <Button Content="Показать участников" Width="160" Click="ShowParticipants_Click"/>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,241 @@
+﻿<Window x:Class="GIBDD.DriverEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GIBDD"
+        mc:Ignorable="d"
+        Title="Редактирование водителя" Height="800" Width="600"
+         MinHeight="770" MaxHeight="830" MinWidth="570" MaxWidth="630" 
+        WindowStartupLocation="CenterScreen">
+
+    <Window.Resources> 
+        <Color x:Key="MainColor1">#FFB5D5CA</Color>
+        <Color x:Key="MainColor2">#FFE0A9AF</Color>
+        <Color x:Key="AdditionalColor1">#FFD1EECE</Color>
+        <Color x:Key="AdditionalColor2">#FFFFFCD6</Color>
+        <Color x:Key="TextColorWhite">#FFFFFFFF</Color>
+        <Color x:Key="TextColorBlack">#FF000000</Color>
+ 
+        <SolidColorBrush x:Key="MainBrush1" Color="{StaticResource MainColor1}"/>
+        <SolidColorBrush x:Key="MainBrush2" Color="{StaticResource MainColor2}"/>
+        <SolidColorBrush x:Key="AdditionalBrush1" Color="{StaticResource AdditionalColor1}"/>
+        <SolidColorBrush x:Key="AdditionalBrush2" Color="{StaticResource AdditionalColor2}"/>
+        <SolidColorBrush x:Key="TextBrushWhite" Color="{StaticResource TextColorWhite}"/>
+        <SolidColorBrush x:Key="TextBrushBlack" Color="{StaticResource TextColorBlack}"/>
+ 
+        <Style x:Key="MainButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush2}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="3">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{StaticResource AdditionalBrush1}"/>
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="{StaticResource MainBrush2}"/>
+                    <Setter Property="Foreground" Value="{StaticResource TextBrushWhite}"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+ 
+        <Style x:Key="TextBoxStyle" TargetType="TextBox">
+            <Setter Property="Background" Value="{StaticResource TextBrushWhite}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="5"/>
+        </Style>
+ 
+        <Style x:Key="ComboBoxStyle" TargetType="ComboBox">
+            <Setter Property="Background" Value="{StaticResource TextBrushWhite}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="5"/>
+        </Style>
+ 
+        <Style x:Key="LabelStyle" TargetType="Label">
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="Padding" Value="0,5"/>
+        </Style>
+ 
+        <Style x:Key="RequiredLabelStyle" TargetType="Label" BasedOn="{StaticResource LabelStyle}">
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+ 
+        <Style x:Key="SectionBorderStyle" TargetType="Border">
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="5"/>
+            <Setter Property="Background" Value="{StaticResource AdditionalBrush2}"/>
+            <Setter Property="Margin" Value="10"/>
+        </Style>
+ 
+        <Style x:Key="PhotoBorderStyle" TargetType="Border">
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="16"/>
+            <Setter Property="Background" Value="{StaticResource AdditionalBrush1}"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid Background="{StaticResource AdditionalBrush2}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+ 
+        <Grid Grid.Row="0">
+            <DockPanel Background="{StaticResource MainBrush1}" Height="40">
+                <Image Source="/images/gibdd_logo.png" Width="32" Height="32" Margin="10,5" Stretch="Uniform"/>
+                <TextBlock Text="ГИБДД - Редактирование водителя" 
+                           Foreground="{StaticResource TextBrushBlack}"
+                           FontSize="16"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center" 
+                           Margin="5"/>
+            </DockPanel>
+        </Grid>
+ 
+        <Grid Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+ 
+            <Grid Grid.Row="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+ 
+                <Border Grid.Column="0" Style="{StaticResource SectionBorderStyle}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,10">
+                        <Border Style="{StaticResource PhotoBorderStyle}">
+                            <Image x:Name="ProfileImage" 
+                                   Stretch="Uniform" 
+                                   MaxWidth="160"
+                                   MaxHeight="200"
+                                   ClipToBounds="True"/>
+                        </Border>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                            <Button x:Name="ChangePhotoButton" 
+                                    Content="Изменить" 
+                                    Style="{StaticResource MainButtonStyle}"
+                                    Width="80" 
+                                    Margin="5" 
+                                    Click="ChangePhotoButton_Click"/>
+                            <Button x:Name="DeletePhotoButton" 
+                                    Content="Удалить" 
+                                    Style="{StaticResource MainButtonStyle}"
+                                    Width="80" 
+                                    Margin="5" 
+                                    Click="DeletePhotoButton_Click"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+ 
+                <Border Grid.Column="1" Style="{StaticResource SectionBorderStyle}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,10">
+                        <Label Content="ID водителя:" Style="{StaticResource LabelStyle}"/>
+                        <TextBox x:Name="DriverIdTextBox" Width="250" Height="30" IsEnabled="False" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Фамилия: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="LastNameTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Имя: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="FirstNameTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Отчество: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="MiddleNameTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+ 
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+ 
+                <Border Grid.Column="0" Style="{StaticResource SectionBorderStyle}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,10">
+                        <Label Content="Адрес регистрации: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="RegistrationAddressTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Адрес проживания:" Style="{StaticResource LabelStyle}"/>
+                        <TextBox x:Name="ResidentialAddressTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Место работы:" Style="{StaticResource LabelStyle}"/>
+                        <ComboBox x:Name="WorkPlaceComboBox" Width="250" Height="30"
+                          DisplayMemberPath="CompanyName" Style="{StaticResource ComboBoxStyle}"/>
+
+                        <Label Content="Должность:" Style="{StaticResource LabelStyle}"/>
+                        <ComboBox x:Name="PositionComboBox" Width="250" Height="30"
+                          DisplayMemberPath="JobName" Style="{StaticResource ComboBoxStyle}"/>
+                    </StackPanel>
+                </Border>
+ 
+                <Border Grid.Column="1" Style="{StaticResource SectionBorderStyle}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,10">
+                        <Label Content="Серия паспорта: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="PassportSerialTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Номер паспорта: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="PassportNumberTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Мобильный телефон: *" Style="{StaticResource RequiredLabelStyle}"/>
+                        <TextBox x:Name="PhoneTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+
+                        <Label Content="Почта:" Style="{StaticResource LabelStyle}"/>
+                        <TextBox x:Name="EmailTextBox" Width="250" Height="30" Style="{StaticResource TextBoxStyle}"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+ 
+            <Grid Grid.Row="2">
+                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="20,10">
+                    <Label Content="Замечания:" Style="{StaticResource LabelStyle}"/>
+                    <TextBox x:Name="CommentsTextBox" Width="560" Height="70" 
+                             TextWrapping="Wrap" AcceptsReturn="True" Style="{StaticResource TextBoxStyle}"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="20">
+                        <Button x:Name="SaveButton" Content="Сохранить" 
+                                Style="{StaticResource MainButtonStyle}"
+                                Width="100" Height="40" Margin="5" Click="SaveButton_Click"/>
+                        <Button x:Name="CancelButton" Content="Отмена" 
+                                Style="{StaticResource MainButtonStyle}"
+                                Width="100" Height="40" Margin="5" Click="CancelButton_Click"/>
+                    </StackPanel>
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

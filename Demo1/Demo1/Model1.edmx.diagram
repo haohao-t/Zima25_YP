@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="edb1a4445f754d548e2797ba7d3f513f" Name="Diagram1">
+        <EntityTypeShape EntityType="DemoModel.Activity" Width="1.5" PointX="3" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Cities" Width="1.5" PointX="3" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Countries" Width="1.5" PointX="0.75" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Directions" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.EventActivity" Width="1.5" PointX="5.25" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.EventJury" Width="1.5" PointX="8.25" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Events" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.EventTypeDirection" Width="1.5" PointX="7.5" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Gender" Width="1.5" PointX="0.75" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Roles" Width="1.5" PointX="0.75" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.TypesOfEvent" Width="1.5" PointX="5.25" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.Users" Width="1.5" PointX="3" PointY="4" IsExpanded="true" />
+        <AssociationConnector Association="DemoModel.FK__EventActi__activ__5AEE82B9" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventJury__activ__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__Users__country_i__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventType__direc__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventActi__event__5BE2A6F2" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventActi__moder__5CD6CB2B" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventJury__event__5FB337D6" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventJury__jury___619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventType__event__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_Events_Moderator" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK__EventType__type___4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.EventCity" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.UserCountry" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.UserDirection" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.UserEvents" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.UserGender" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.UserRoles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

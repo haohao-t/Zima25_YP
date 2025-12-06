@@ -1,0 +1,282 @@
+﻿<Window x:Class="GIBDD.Drivers"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GIBDD"
+        mc:Ignorable="d" WindowStartupLocation="CenterScreen"
+        Title="Водители" Height="500" Width="800"
+         MinHeight="470" MaxHeight="540" MinWidth="770" MaxWidth="820" >
+
+    <Window.Resources>
+        <Color x:Key="MainColor1">#FFB5D5CA</Color>
+        <Color x:Key="MainColor2">#FFE0A9AF</Color>
+        <Color x:Key="AdditionalColor1">#FFD1EECE</Color>
+        <Color x:Key="AdditionalColor2">#FFFFFCD6</Color>
+        <Color x:Key="TextColorWhite">#FFFFFFFF</Color>
+        <Color x:Key="TextColorBlack">#FF000000</Color>
+
+        <SolidColorBrush x:Key="MainBrush1" Color="{StaticResource MainColor1}"/>
+        <SolidColorBrush x:Key="MainBrush2" Color="{StaticResource MainColor2}"/>
+        <SolidColorBrush x:Key="AdditionalBrush1" Color="{StaticResource AdditionalColor1}"/>
+        <SolidColorBrush x:Key="AdditionalBrush2" Color="{StaticResource AdditionalColor2}"/>
+        <SolidColorBrush x:Key="TextBrushWhite" Color="{StaticResource TextColorWhite}"/>
+        <SolidColorBrush x:Key="TextBrushBlack" Color="{StaticResource TextColorBlack}"/>
+
+        <Style x:Key="MainButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush2}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="3">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{StaticResource AdditionalBrush1}"/>
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="{StaticResource MainBrush2}"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="ExitButtonStyle" TargetType="Button" BasedOn="{StaticResource MainButtonStyle}">
+            <Setter Property="Background" Value="{StaticResource MainBrush2}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushWhite}"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+
+        <Style x:Key="TabItemStyle" TargetType="TabItem">
+            <Setter Property="Background" Value="{StaticResource AdditionalBrush2}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Normal"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Style.Triggers>
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="{StaticResource MainBrush1}"/>
+                    <Setter Property="FontWeight" Value="Bold"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="DataGridStyle" TargetType="DataGrid">
+            <Setter Property="Background" Value="{StaticResource AdditionalBrush2}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="RowBackground" Value="{StaticResource AdditionalBrush2}"/>
+            <Setter Property="AlternatingRowBackground" Value="{StaticResource AdditionalBrush1}"/>
+            <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="VerticalGridLinesBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="HeadersVisibility" Value="Column"/>
+        </Style>
+
+        <Style x:Key="DataGridHeaderStyle" TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Padding" Value="5"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush2}"/>
+            <Setter Property="BorderThickness" Value="0,0,1,1"/>
+        </Style>
+
+        <Style x:Key="DataGridCellStyle" TargetType="DataGridCell">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="BorderThickness" Value="0,0,1,0"/>
+            <Style.Triggers>
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="{StaticResource MainBrush2}"/>
+                    <Setter Property="Foreground" Value="{StaticResource TextBrushWhite}"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="HeaderTextStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource TextBrushBlack}"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="WindowHeaderStyle" TargetType="DockPanel">
+            <Setter Property="Background" Value="{StaticResource MainBrush1}"/>
+            <Setter Property="Height" Value="40"/>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <DockPanel Style="{StaticResource WindowHeaderStyle}">
+                <Image Source="/images/gibdd_logo.png" Width="32" Height="32" Margin="10,5" Stretch="Uniform"/>
+                <TextBlock Text="ГИБДД - Управление водителями" Style="{StaticResource HeaderTextStyle}" Margin="5"/>
+                <Button x:Name="ExitButton" Margin="10" Content="Выйти" DockPanel.Dock="Right" 
+                        Style="{StaticResource ExitButtonStyle}" Click="ExitButton_Click"/>
+            </DockPanel>
+        </Grid>
+
+        <Grid Grid.Row="1" Background="{StaticResource AdditionalBrush2}">
+            <TabControl>
+                <TabItem Header="Водители" Style="{StaticResource TabItemStyle}">
+                    <StackPanel Background="{StaticResource AdditionalBrush2}">
+                        <DataGrid x:Name="DriversDataGrid"
+                  Style="{StaticResource DataGridStyle}"
+                  ColumnHeaderStyle="{StaticResource DataGridHeaderStyle}"
+                  CellStyle="{StaticResource DataGridCellStyle}"
+                  AutoGenerateColumns="False"
+                  MaxHeight="300"
+                  VerticalScrollBarVisibility="Auto"
+                  IsReadOnly="True"
+                  MouseDoubleClick="DriversDataGrid_MouseDoubleClick">
+                            <DataGrid.Columns>
+                                <DataGridTemplateColumn Header="Фото" Width="60" HeaderStyle="{StaticResource DataGridHeaderStyle}">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <Border Width="40" Height="40" Background="{StaticResource AdditionalBrush1}" 
+                             CornerRadius="5" BorderBrush="{StaticResource MainBrush1}" BorderThickness="1">
+                                                <Image Source="{Binding ImageSource}" 
+Stretch="UniformToFill"
+HorizontalAlignment="Center"
+VerticalAlignment="Center"
+ToolTip="Фото водителя"/>
+                                            </Border>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTextColumn Header="ID" Binding="{Binding DriverId}" Width="Auto"/>
+                                <DataGridTextColumn Header="Имя" Binding="{Binding DriverName}" Width="*"/>
+                                <DataGridTextColumn Header="Фамилия" Binding="{Binding DriverLastname}" Width="*"/>
+                                <DataGridTextColumn Header="Отчество" Binding="{Binding DriverMiddlename}" Width="*"/>
+                                <DataGridTextColumn Header="Серия паспорта" Binding="{Binding PassportSerial}" Width="Auto"/>
+                                <DataGridTextColumn Header="Номер паспорта" Binding="{Binding PassportNumber}" Width="Auto"/>
+                                <DataGridTextColumn Header="Телефон" Binding="{Binding Phone}" Width="Auto"/>
+                                <DataGridTextColumn Header="Email" Binding="{Binding Email}" Width="*"/>
+
+                               
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="10,10,0,0">
+                            <Button x:Name="AddOrderBtn"
+                    Content="Добавить водителя"
+                    Click="AddOrderBtn_Click"
+                    Style="{StaticResource MainButtonStyle}"
+                    Margin="0,0,10,0"
+                    MinWidth="130"/>
+                            <Button x:Name="DeleteOrderBtn"
+                    Content="Удалить водителя"
+                    Click="DeleteDriverBtn_Click"
+                    Style="{StaticResource MainButtonStyle}"
+                    MinWidth="130"/>
+                        </StackPanel>
+                    </StackPanel>
+                </TabItem>
+
+                <TabItem Header="Водительские удостоверения" Style="{StaticResource TabItemStyle}">
+                    <StackPanel Background="{StaticResource AdditionalBrush2}">
+                        <DataGrid x:Name="LicencesDataGrid"
+                  Style="{StaticResource DataGridStyle}"
+                  ColumnHeaderStyle="{StaticResource DataGridHeaderStyle}"
+                  CellStyle="{StaticResource DataGridCellStyle}"
+                  AutoGenerateColumns="False"
+                  MaxHeight="300"
+                  VerticalScrollBarVisibility="Auto"
+                  MouseDoubleClick="LicencesDataGrid_MouseDoubleClick"
+                  IsReadOnly="True">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID ВУ" Binding="{Binding LicenceId}" Width="Auto"/>
+                                <DataGridTextColumn Header="Водитель" Binding="{Binding DriverFullName}" Width="Auto"/>
+                                <DataGridTextColumn Header="Дата выдачи" Binding="{Binding LicenceDate, StringFormat=dd.MM.yyyy}" Width="Auto"/>
+                                <DataGridTextColumn Header="Срок действия" Binding="{Binding ExpireDate, StringFormat=dd.MM.yyyy}" Width="Auto"/>
+                                <DataGridTextColumn Header="Серия ВУ" Binding="{Binding LicenceSeries}" Width="Auto"/>
+                                <DataGridTextColumn Header="Номер ВУ" Binding="{Binding LicenceNumber}" Width="Auto"/>
+                                <DataGridTextColumn Header="Статус" Binding="{Binding LastStatus}" Width="*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="10,10,0,0">
+                            <Button x:Name="AddLicenceBtn"
+                    Content="Добавить ВУ"
+                    Click="AddLicenceBtn_Click"
+                    Style="{StaticResource MainButtonStyle}"
+                    Margin="0,0,10,0"
+                    MinWidth="120"/>
+                            <Button x:Name="RevokeLicenceBtn"
+                    Content="Аннулировать ВУ"
+                    Click="RevokeLicenceBtn_Click"
+                    Style="{StaticResource MainButtonStyle}"
+                    MinWidth="130"/>
+                        </StackPanel>
+                    </StackPanel>
+                </TabItem>
+
+                <TabItem Header="Автомобили" Style="{StaticResource TabItemStyle}">
+                    <StackPanel Background="{StaticResource AdditionalBrush2}">
+                        <DataGrid x:Name="CarsDataGrid"
+                        Style="{StaticResource DataGridStyle}"
+                        ColumnHeaderStyle="{StaticResource DataGridHeaderStyle}"
+                        CellStyle="{StaticResource DataGridCellStyle}"
+                        AutoGenerateColumns="False"
+                        MaxHeight="300"
+                        MouseDoubleClick="CarsDataGrid_MouseDoubleClick"
+                        VerticalScrollBarVisibility="Auto"
+                        IsReadOnly="True" SelectionChanged="CarsDataGrid_SelectionChanged">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="Auto"/>
+                                <DataGridTextColumn Header="VIN" Binding="{Binding Vin}" Width="120"/>
+                                <DataGridTextColumn Header="Производитель" Binding="{Binding Model.Manufacturer.ManufacturerName}" Width="*"/>
+                                <DataGridTextColumn Header="Модель" Binding="{Binding Model.ModelName}" Width="*"/>
+                                <DataGridTextColumn Header="Год" Binding="{Binding VehicleYear}" Width="Auto"/>
+                                <DataGridTextColumn Header="Вес" Binding="{Binding VehicleWeight}" Width="Auto"/>
+                                <DataGridTextColumn Header="Цвет" Binding="{Binding ColorNumNavigation.ColorNameRu}" Width="Auto"/>
+                                <DataGridTextColumn Header="Тип двигателя" Binding="{Binding Engine.NameRu}" Width="Auto"/>
+                                <DataGridTextColumn Header="Привод" Binding="{Binding TypeOfDrive.TypeDriveName}" Width="Auto"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="10,10,0,0">
+                            <Button x:Name="AddCarBtn"
+                                Content="Добавить автомобиль"
+                                Click="AddCarBtn_Click"
+                                Style="{StaticResource MainButtonStyle}"
+                                Margin="0,0,10,0"
+                                MinWidth="140"/>
+                            <Button x:Name="DeleteCarBtn"
+                                Content="Удалить автомобиль"
+                                Click="DeleteCarBtn_Click"
+                                Style="{StaticResource MainButtonStyle}"
+                                MinWidth="140"/>
+                        </StackPanel>
+                    </StackPanel>
+                </TabItem>
+            </TabControl>
+        </Grid>
+    </Grid>
+</Window>

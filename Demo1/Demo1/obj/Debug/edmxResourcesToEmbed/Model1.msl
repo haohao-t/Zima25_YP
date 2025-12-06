@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище DemoModelContainer" CdmEntityContainer="DemoEntities">
+    <EntitySetMapping Name="Activity">
+      <EntityTypeMapping TypeName="DemoModel.Activity">
+        <MappingFragment StoreEntitySet="Activity">
+          <ScalarProperty Name="id_activity" ColumnName="id_activity" />
+          <ScalarProperty Name="activity1" ColumnName="activity" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Cities">
+      <EntityTypeMapping TypeName="DemoModel.Cities">
+        <MappingFragment StoreEntitySet="Cities">
+          <ScalarProperty Name="id_city" ColumnName="id_city" />
+          <ScalarProperty Name="name_city" ColumnName="name_city" />
+          <ScalarProperty Name="source_city" ColumnName="source_city" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Countries">
+      <EntityTypeMapping TypeName="DemoModel.Countries">
+        <MappingFragment StoreEntitySet="Countries">
+          <ScalarProperty Name="id_country" ColumnName="id_country" />
+          <ScalarProperty Name="country_code" ColumnName="country_code" />
+          <ScalarProperty Name="country_code2" ColumnName="country_code2" />
+          <ScalarProperty Name="name_country" ColumnName="name_country" />
+          <ScalarProperty Name="english_name_country" ColumnName="english_name_country" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Directions">
+      <EntityTypeMapping TypeName="DemoModel.Directions">
+        <MappingFragment StoreEntitySet="Directions">
+          <ScalarProperty Name="id_direction" ColumnName="id_direction" />
+          <ScalarProperty Name="direction_name" ColumnName="direction_name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EventActivity">
+      <EntityTypeMapping TypeName="DemoModel.EventActivity">
+        <MappingFragment StoreEntitySet="EventActivity">
+          <ScalarProperty Name="activity_id" ColumnName="activity_id" />
+          <ScalarProperty Name="event_id" ColumnName="event_id" />
+          <ScalarProperty Name="day_event" ColumnName="day_event" />
+          <ScalarProperty Name="time_event" ColumnName="time_event" />
+          <ScalarProperty Name="moderator_id" ColumnName="moderator_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EventJury">
+      <EntityTypeMapping TypeName="DemoModel.EventJury">
+        <MappingFragment StoreEntitySet="EventJury">
+          <ScalarProperty Name="event_id" ColumnName="event_id" />
+          <ScalarProperty Name="activity_id" ColumnName="activity_id" />
+          <ScalarProperty Name="jury_id" ColumnName="jury_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Events">
+      <EntityTypeMapping TypeName="DemoModel.Events">
+        <MappingFragment StoreEntitySet="Events">
+          <ScalarProperty Name="id_event" ColumnName="id_event" />
+          <ScalarProperty Name="events_name" ColumnName="events_name" />
+          <ScalarProperty Name="date_event" ColumnName="date_event" />
+          <ScalarProperty Name="day" ColumnName="day" />
+          <ScalarProperty Name="user_id" ColumnName="user_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EventTypeDirection">
+      <EntityTypeMapping TypeName="DemoModel.EventTypeDirection">
+        <MappingFragment StoreEntitySet="EventTypeDirection">
+          <ScalarProperty Name="event_id" ColumnName="event_id" />
+          <ScalarProperty Name="type_id" ColumnName="type_id" />
+          <ScalarProperty Name="direction_id" ColumnName="direction_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Gender">
+      <EntityTypeMapping TypeName="DemoModel.Gender">
+        <MappingFragment StoreEntitySet="Gender">
+          <ScalarProperty Name="id_gender" ColumnName="id_gender" />
+          <ScalarProperty Name="gender_name" ColumnName="gender_name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Roles">
+      <EntityTypeMapping TypeName="DemoModel.Roles">
+        <MappingFragment StoreEntitySet="Roles">
+          <ScalarProperty Name="id_role" ColumnName="id_role" />
+          <ScalarProperty Name="role_name" ColumnName="role_name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="DemoModel.sysdiagrams">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TypesOfEvent">
+      <EntityTypeMapping TypeName="DemoModel.TypesOfEvent">
+        <MappingFragment StoreEntitySet="TypesOfEvent">
+          <ScalarProperty Name="id_type" ColumnName="id_type" />
+          <ScalarProperty Name="name_type" ColumnName="name_type" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Users">
+      <EntityTypeMapping TypeName="DemoModel.Users">
+        <MappingFragment StoreEntitySet="Users">
+          <ScalarProperty Name="id_user" ColumnName="id_user" />
+          <ScalarProperty Name="last_name" ColumnName="last_name" />
+          <ScalarProperty Name="first_name" ColumnName="first_name" />
+          <ScalarProperty Name="middle_name" ColumnName="middle_name" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="date_of_birth" ColumnName="date_of_birth" />
+          <ScalarProperty Name="country_id" ColumnName="country_id" />
+          <ScalarProperty Name="phone_number" ColumnName="phone_number" />
+          <ScalarProperty Name="user_password" ColumnName="user_password" />
+          <ScalarProperty Name="user_image" ColumnName="user_image" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <AssociationSetMapping Name="EventCity" TypeName="DemoModel.EventCity" StoreEntitySet="EventCity">
+      <EndProperty Name="Cities">
+        <ScalarProperty Name="id_city" ColumnName="city_id" />
+      </EndProperty>
+      <EndProperty Name="Events">
+        <ScalarProperty Name="id_event" ColumnName="event_id" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="UserCountry" TypeName="DemoModel.UserCountry" StoreEntitySet="UserCountry">
+      <EndProperty Name="Countries">
+        <ScalarProperty Name="id_country" ColumnName="country_id" />
+      </EndProperty>
+      <EndProperty Name="Users">
+        <ScalarProperty Name="id_user" ColumnName="user_id" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="UserDirection" TypeName="DemoModel.UserDirection" StoreEntitySet="UserDirection">
+      <EndProperty Name="Directions">
+        <ScalarProperty Name="id_direction" ColumnName="direction_id" />
+      </EndProperty>
+      <EndProperty Name="Users">
+        <ScalarProperty Name="id_user" ColumnName="user_id" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="UserEvents" TypeName="DemoModel.UserEvents" StoreEntitySet="UserEvents">
+      <EndProperty Name="Events">
+        <ScalarProperty Name="id_event" ColumnName="event_id" />
+      </EndProperty>
+      <EndProperty Name="Users">
+        <ScalarProperty Name="id_user" ColumnName="user_id" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="UserGender" TypeName="DemoModel.UserGender" StoreEntitySet="UserGender">
+      <EndProperty Name="Gender">
+        <ScalarProperty Name="id_gender" ColumnName="gender_id" />
+      </EndProperty>
+      <EndProperty Name="Users">
+        <ScalarProperty Name="id_user" ColumnName="user_id" />
+      </EndProperty>
+    </AssociationSetMapping>
+    <AssociationSetMapping Name="UserRoles" TypeName="DemoModel.UserRoles" StoreEntitySet="UserRoles">
+      <EndProperty Name="Roles">
+        <ScalarProperty Name="id_role" ColumnName="role_id" />
+      </EndProperty>
+      <EndProperty Name="Users">
+        <ScalarProperty Name="id_user" ColumnName="user_id" />
+      </EndProperty>
+    </AssociationSetMapping>
+  </EntityContainerMapping>
+</Mapping>
